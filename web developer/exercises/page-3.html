@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Matheus Carvalho 82769 -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Page with Sections</title>
+    <meta name="description" content="A sample web page with multiple sections.">
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+        body {
+            @apply bg-[#FFDBB0] text-[#564172] font-sans m-0 p-0 min-h-screen flex flex-col justify-between;
+        }
+
+        header {
+            @apply bg-[#428C8B] text-[#FFDBB0] py-16 px-6 text-center shadow-md;
+        }
+
+        header h1 {
+            @apply text-4xl md:text-5xl font-bold tracking-tight mb-2 text-[#FFDBB0];
+        }
+
+        main {
+            @apply flex-grow py-12 px-6 flex justify-center;
+        }
+
+        .content-container {   
+            @apply max-w-2xl w-full;
+        }
+
+        section {
+            @apply mb-10;
+        }
+
+        section h2 {   
+            @apply text-2xl font-bold text-[#995757] mb-4;
+        }
+
+        section h3 {   
+            @apply text-xl font-bold text-[#995757] mb-3;
+        }
+
+        section p {   
+            @apply mb-4 leading-relaxed text-[#564172];
+        }
+
+        footer {
+            @apply py-6 px-6 text-center;
+        }
+
+        a {
+            @apply text-[#428C8B] underline font-medium hover:text-[#995757] transition-colors;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Hero block -->
+    <header>
+        <h1>Big heading</h1>
+        <p class="text-xl text-[#FFDBB0]/90">Smaller sub-heading</p>
+    </header>
+
+    <!-- Main content of web page in sections -->
+    <main>
+        <div class="content-container">
+            <section>
+                <h2>Smaller Heading</h2>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Minima exercitationem, fuga doloribus sequi sint eveniet nobis nulla obcaecati quibusdam quae, quia aliquam mollitia ea vel ullam dolores natus in quisquam?</p>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae molestias quod tenetur iste modi, doloremque earum consequatur eos praesentium eligendi delectus unde quaerat velit, illum saepe possimus accusamus fugiat consequuntur.</p>
+            </section>
+
+            <section>
+                <h2>Smaller Heading</h2>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Minima exercitationem, fuga doloribus sequi sint eveniet nobis nulla obcaecati quibusdam quae, quia aliquam mollitia ea vel ullam dolores natus in quisquam?</p>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae molestias quod tenetur iste modi, doloremque earum consequatur eos praesentium eligendi delectus unde quaerat velit, illum saepe possimus accusamus fugiat consequuntur.</p>
+            </section>
+
+            <section>
+                <h2>Smaller Heading</h2>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Minima exercitationem, fuga doloribus sequi sint eveniet nobis nulla obcaecati quibusdam quae, quia aliquam mollitia ea vel ullam dolores natus in quisquam?</p>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae molestias quod tenetur iste modi, doloremque earum consequatur eos praesentium eligendi delectus unde quaerat velit, illum saepe possimus accusamus fugiat consequuntur.</p>
+            </section>
+
+            <section>
+                <h2>Smaller Heading</h2>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Minima exercitationem, fuga doloribus sequi sint eveniet nobis nulla obcaecati quibusdam quae, quia aliquam mollitia ea vel ullam dolores natus in quisquam?</p>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae molestias quod tenetur iste modi, doloremque earum consequatur eos praesentium eligendi delectus unde quaerat velit, illum saepe possimus accusamus fugiat consequuntur.</p>
+            </section>
+
+            <section>
+                <h2>Smaller Heading</h2>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Minima exercitationem, fuga doloribus sequi sint eveniet nobis nulla obcaecati quibusdam quae, quia aliquam mollitia ea vel ullam dolores natus in quisquam?</p>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae molestias quod tenetur iste modi, doloremque earum consequatur eos praesentium eligendi delectus unde quaerat velit, illum saepe possimus accusamus fugiat consequuntur.</p>
+            </section>
+
+            <section>
+                <h2>Smaller Heading</h2>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Minima exercitationem, fuga doloribus sequi sint eveniet nobis nulla obcaecati quibusdam quae, quia aliquam mollitia ea vel ullam dolores natus in quisquam?</p>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae molestias quod tenetur iste modi, doloremque earum consequatur eos praesentium eligendi delectus unde quaerat velit, illum saepe possimus accusamus fugiat consequuntur.</p>
+                
+                <p class="mt-8"><a href="../index.html">Back to Home page</a></p>
+            </section>
+        </div>
+    </main>
+    <footer>
+    </footer>
+</body>
+
+</html>
