@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect x='2' y='2' width='32' height='32' rx='8' fill='%2338bdf8'/%3E%3Ctext x='18' y='23' text-anchor='middle' font-family='Arial,sans-serif' font-size='14' font-weight='700' fill='%230f172a'%3EMC%3C/text%3E%3C/svg%3E">
 
     <title>Matheus Carvalho 82769 | Portfolio Website</title>
 	<meta name="description" content="Short, unique description of web page. Often used as the snippet shown in search results. About 120 characters is ideal.">
@@ -39,7 +40,8 @@
         @apply block shrink-0;
     }
 
-    .site-nav-logo img {
+    .site-nav-logo img,
+    .site-nav-logo svg {
         @apply block h-10 w-auto;
     }
 
@@ -203,6 +205,10 @@
        text stays a readable width. */
     .three-col-intro-left .three-col-intro {
         @apply max-w-[460px] text-left lg:max-w-[1356px];
+    }
+
+    .three-col-small-2.three-col-intro-left .three-col-intro {
+        @apply max-w-[1356px];
     }
 
     .three-col-intro-left .three-col-intro > * {
@@ -527,7 +533,13 @@
      On each page, move it to that page's link. -->
 <nav class="site-nav bg-slate-900" aria-label="Main">
     <div class="site-nav-bar">
-        <a class='site-nav-logo' href='/dorset/projects-ui/project-home-checklist/resources/w-dark-home/'><img src="assets/img/logo-white.png" alt="Matheus Cavalho"></a>
+        <a class='site-nav-logo' href='/dorset/projects-ui/project-home-checklist/resources/w-dark-home/' aria-label="Matheus Carvalho home">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 40" width="210" height="40" role="img" aria-label="Matheus Carvalho">
+                <rect x="2" y="4" width="32" height="32" rx="8" fill="#38bdf8" />
+                <text x="18" y="25" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#0f172a">MC</text>
+                <text x="44" y="25" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#ffffff">Matheus Carvalho</text>
+            </svg>
+        </a>
         <button type="button" class="site-nav-toggle text-slate-300" aria-expanded="false" aria-controls="site-nav-menu" aria-label="Menu">
             <svg class="site-nav-icon-open" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"/></svg>
             <svg class="site-nav-icon-close" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12"/></svg>
@@ -640,7 +652,7 @@
             <nav class="site-footer-nav" aria-label="Footer">
                 <ul class="site-footer-links">
                     <li><a class='site-footer-link text-sky-300 hover:text-sky-100' href='/dorset/projects-ui/project-home-checklist/resources/w-dark-home/'>Home</a></li>
-                    <li><a href="portfolio/index.html" class="site-footer-link text-sky-300 hover:text-sky-100">Portfolio</a></li>
+                    <li><a href="portfolio/index.html" class="site-nav-link text-sky-300 hover:text-sky-100">Portfolio</a></li>
                     <li><a href="store/index.html" class="site-footer-link text-sky-300 hover:text-sky-100">Store</a></li>
                     <li><a href="contact/index.html" class="site-footer-link text-sky-300 hover:text-sky-100">Contact</a></li>
 
@@ -681,4 +693,3 @@
 
 </body>
 </html>
-
